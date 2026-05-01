@@ -1,5 +1,5 @@
 ```markdown
-# 🔍 Plagiarism Checker! - Frontend
+# 🔍 Plagiarism Checker - Frontend
 
 A modern, AI-powered plagiarism detection web application built with Next.js 14. Upload documents and get instant plagiarism analysis with beautiful visualizations and dark mode support.
 
